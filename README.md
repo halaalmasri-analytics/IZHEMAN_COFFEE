@@ -3,6 +3,7 @@
 An end-to-end Business Intelligence solution developed for **Izhiman's Coffee (بن أزحيمان)**. This project transforms raw transactional retail data into an interactive, multi-page Power BI dashboard designed to optimize product revenue, identify customer trends, and uncover operational bottlenecks.
 
 ---
+![performance izheman](performance izhemn.png)
 
 ## 🚀 Project Overview
 The primary goal of this project was to move away from static data tracking and build a data infrastructure capable of delivering deep, actionable strategic insights to stakeholders. The project addresses key business pillars: executive performance overview, channel & customer dynamics, and product promotion optimization.
